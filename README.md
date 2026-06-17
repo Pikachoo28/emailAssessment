@@ -1,2 +1,0 @@
-# emailAssessment
-Complete email assessment
